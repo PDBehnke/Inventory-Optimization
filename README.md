@@ -68,11 +68,10 @@ The analysis is built entirely in Excel, using pivot tables, slicers, and formul
 - Safety stock is estimated using buffer days rather than demand variability
 - Seasonal demand is exploratory, not forecast-based
 
-These assumptions are explicitly documented to maintain transparency.
-
 ### Stock Status Classification
 
 1. Stockout Imminent - Days of Inventory <= Lead Time
 2. At Risk - Inventory <= Reorder Point
 3. Overstocked - Days of Inventory > 21
+
 4. Healthy - All other cases
